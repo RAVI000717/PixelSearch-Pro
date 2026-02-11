@@ -1,0 +1,7 @@
+{
+  "name": "PixelSearch Pro - Ultra Premium Image Discovery",
+  "description": "A high-performance image search engine using Unsplash API with advanced UI/UX, integrated monetization slots, and intelligent search features.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
